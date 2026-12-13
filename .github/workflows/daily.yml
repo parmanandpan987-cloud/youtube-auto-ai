@@ -1,0 +1,14 @@
+
+name: Daily YouTube Automation
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '30 5 * * *'
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Test cloud workflow
+        run: echo "Cloud automation is running successfully!"
